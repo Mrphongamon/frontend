@@ -158,7 +158,7 @@ export default function ContactPage() {
                   อีเมล
                 </p>
                 <p className="text-sm text-slate-300 mt-1">
-                  contact@wehouse.local
+                  wehouse@gmail.com
                 </p>
               </div>
               <div>

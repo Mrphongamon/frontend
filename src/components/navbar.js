@@ -35,7 +35,7 @@ export default function Navbar() {
             href="/"
             className="text-2xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400 hover:opacity-80 transition-all duration-300 transform hover:scale-105"
           >
-            WE HOUSE
+          ระบบดูสถานะห้องพัก
           </Link>
 
           {/* Main Menu */}
