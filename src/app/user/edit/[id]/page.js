@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Swal from "sweetalert2";
 
-const API_URL = "https://api.itdev.cmtc.ac.th/users";
+const API_URL = "https://6b0fc380c997849d0c510232.mockapi.io/api/v1/product";
 
 export default function FormEdit() {
   const params = useParams();
