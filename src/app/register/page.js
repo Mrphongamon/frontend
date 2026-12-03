@@ -130,7 +130,7 @@ export default function FormRegister() {
       } else if (response.status >= 500) {
         await Swal.fire({
           icon: "error",
-          title: `ระบบขัดข้อง (status: ${response.status})`,
+          title: `เชื่อมเซิร์ฟเวอร์ไม่ได้ (status: ${response.status})`,
           text: result.message || "เกิดข้อผิดพลาดที่เซิร์ฟเวอร์ กรุณาลองใหม่อีกครั้งในภายหลัง",
           confirmButtonText: "ตกลง",
           confirmButtonColor: "#d33",
@@ -149,10 +149,10 @@ export default function FormRegister() {
       const isOffline = typeof navigator !== "undefined" && !navigator.onLine;
       await Swal.fire({
         icon: "error",
-        title: "เชื่อมต่อเน็ตไม่ได้",
+        title: "เชื่อมเซิร์ฟเวอร์ไม่ได้",
         text: isOffline
-          ? "ไม่มีการเชื่อมต่ออินเทอร์เน็ต กรุณาเปิด Wi-Fi หรือเน็ตมือถือแล้วลองใหม่"
-          : "ไม่สามารถเชื่อมต่ออินเทอร์เน็ตหรือเซิร์ฟเวอร์ได้ กรุณาตรวจสอบการเชื่อมต่อเน็ตแล้วลองใหม่อีกครั้ง",
+          ? "เชื่อมเซิร์ฟเวอร์ไม่ได้  (ไม่มีการเชื่อมต่ออินเทอร์เน็ต กรุณาตรวจสอบการเชื่อมต่อแล้วลองใหม่)"
+          : "เชื่อมเซิร์ฟเวอร์ไม่ได้  กรุณาตรวจสอบการเชื่อมต่ออินเทอร์เน็ตหรือเซิร์ฟเวอร์แล้วลองใหม่อีกครั้ง",
         confirmButtonText: "ตกลง",
         confirmButtonColor: "#d33",
       });
